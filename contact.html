@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact & Trial Class Enquiry | YogaFlow Studio Bangalore</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact YogaFlow Studio in Bangalore for yoga trial classes, memberships, corporate or private sessions." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="contact">
+  <header class="header">
+    <nav class="nav container">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">YF</div>
+        <div class="brand-text">
+          <span>YogaFlow Studio</span>
+          <span>Breath · Balance · Strength</span>
+        </div>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <div class="nav-links">
+        <a href="index.html" class="">Home</a>
+        <a href="classes.html" class="">Classes</a>
+        <a href="instructors.html" class="">Instructors</a>
+        <a href="schedule.html" class="">Schedule & Pricing</a>
+        <a href="gallery.html" class="">Gallery</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <div class="two-col contact-layout">
+      <div>
+        <h1 class="page-title">Contact & trial bookings</h1>
+        <p class="page-subtitle">
+          Share a few details and we’ll help you pick the right batch and plan. You can also ask
+          about corporate sessions or private classes.
+        </p>
+
+        <div class="contact-block">
+          <h2 class="section-title">Studio location</h2>
+          <p>
+            <strong>YogaFlow Studio</strong><br />
+            3rd Floor, LightHouse Plaza<br />
+            Indiranagar, Bangalore – 560038
+          </p>
+          <p>
+            Call / WhatsApp: <strong>+91-98765 43210</strong><br />
+            Email: <strong>hello@yogaflowstudio.in</strong>
+          </p>
+          <p class="note-text small-note">
+            First-time visitors: Please arrive 10–15 minutes early so we can understand your goals and any injuries.
+          </p>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="section-title">Enquiry form</h2>
+        <form class="form" id="enquiryForm">
+          <div class="form-row">
+            <label for="name">Full name *</label>
+            <input id="name" type="text" required />
+          </div>
+          <div class="form-row">
+            <label for="phone">Phone / WhatsApp *</label>
+            <input id="phone" type="tel" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" type="email" />
+          </div>
+          <div class="form-row">
+            <label for="goal">Primary goal *</label>
+            <select id="goal" required>
+              <option value="">Select</option>
+              <option>General fitness & strength</option>
+              <option>Stress & sleep</option>
+              <option>Back / neck pain support</option>
+              <option>Flexibility & mobility</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="experience">Yoga experience</label>
+            <input id="experience" type="text" placeholder="e.g. absolute beginner / 1 year on-off" />
+          </div>
+          <div class="form-row">
+            <label for="timing">Preferred timing</label>
+            <input id="timing" type="text" placeholder="e.g. weekday mornings / weekends only" />
+          </div>
+          <div class="form-row">
+            <label for="message">Anything else we should know?</label>
+            <textarea id="message" placeholder="Injuries, medical notes, or specific preferences."></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Submit enquiry</button>
+          <p class="form-note">
+            This is not an instant booking. Our team will call or message you to confirm a slot for your first class.
+          </p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> YogaFlow Studio. All rights reserved.</p>
+      <p>Bangalore · In-studio & online sessions.</p>
+    </div>
+  </footer>
+  <div id="chatbot-root"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
